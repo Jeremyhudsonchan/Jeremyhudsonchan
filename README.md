@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jeremy Hudson Chan</h1>
-<h3 align="center">A Data Scientist/Machine Learning Engineer @ Ernst & Young</h3>
+<h3 align="center">A Forward Deployed Engineer @ Snorkel AI</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jeremyhudsonchan&label=Profile%20views&color=0e75b6&style=flat" alt="jeremyhudsonchan" /> </p>
 
